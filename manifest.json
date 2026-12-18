@@ -2,7 +2,7 @@
   "name": "CAGISStreetView",
   "label": "CAGIS Street View",
   "type": "widget",
-  "version": "1.20.0",
+  "version": "1.0.0",
   "exbVersion": "1.20.0",
   "author": "CAGIS",
   "description": "Drop a pegman on the map to open Google Street View. A view cone on the map turns to show which way you are looking.",
