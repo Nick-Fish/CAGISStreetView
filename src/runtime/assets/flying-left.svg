@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="14.73983"
+   height="25.527693"
+   viewBox="0 0 14.73983 25.527693"
+   version="1.1"
+   id="svg77"
+   xml:space="preserve"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><!-- ═══════════════════════════════════════════
+       SHARED DEFINITIONS
+       Drop shadow filter + reusable button rects
+  ════════════════════════════════════════════ --><defs
+     id="defs2"><!-- Drop shadow applied to each button group --><!-- Default button background --><!-- Active/orange button background --><style
+       id="style9">.cls-1,.cls-4{fill:none;}.cls-2{clip-path:url(#clip-path);}.cls-3,.cls-5{fill:#379f52;}.cls-4{stroke:#379f52;stroke-width:2.93px;}.cls-5{font-size:47px;font-family:AvenirNext-Medium, Avenir Next;font-weight:500;letter-spacing:0.24em;}.cls-6{letter-spacing:0.24em;}.cls-7{letter-spacing:0.25em;}</style></defs><!-- ═══════════════════════════════════════════
+       LAYER 1 — Default State (white + orange)
+  ════════════════════════════════════════════ --><g
+     id="g89-2-7-9"
+     transform="matrix(1.0173281,-0.31109049,0.31109049,1.0173281,-27.771462,-2.4167737)"
+     style="display:inline"><path
+       d="m 21.858756,25.074959 1.866429,-4.989861 v 4.504606 l -1.420162,9.699476 2.031621,0.184323 2.339817,-8.382892 2.591304,8.382892 2.034087,-0.184323 -1.674115,-9.699476 v -4.504606 l 1.866429,4.989861 2.07107,-0.485255 -2.031622,-6.663806 c -0.310454,-0.9439 -1.421627,-1.60637 -2.697322,-1.608116 H 24.51663 c -1.27716,0 -2.389128,0.662055 -2.699789,1.608116 l -2.029155,6.663806 2.07107,0.485255"
+       style="fill:#e6751c;fill-opacity:1;stroke-width:2.15344"
+       id="path1-93-6-4-4" /><path
+       d="m 24.482651,12.836351 c 0,-1.20925 0.945,-2.187499 2.10875,-2.187499 h 0.1575 c 1.16375,0 2.10875,0.978249 2.10875,2.187499 0,1.207501 -0.945,2.1875 -2.10875,2.1875 h -0.1575 c -1.1655,0 -2.10875,-0.979999 -2.10875,-2.1875"
+       id="path1-61-5-3-8"
+       style="fill:#e6751c;fill-opacity:1;stroke-width:1.75" /></g><!-- end layer-default --><!-- ═══════════════════════════════════════════
+       LAYER 2 — Active / Selected State
+       (orange button bg, all strokes white)
+  ════════════════════════════════════════════ --><!-- end layer-active --></svg>
